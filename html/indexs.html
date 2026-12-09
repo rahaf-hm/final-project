@@ -3,10 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>AURA | Home</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <h1>Welcome to My Website</h1>
-  <p>This is a sample HTML page.</p>  
+    <header class="navbar">
+        <button class="menu-btn">
+            <img src="../images/menu.png" alt="Menu">
+        </button>
+        <h1 class="logo">AURA</h1>
+        <div class="nav-icons">
+            <a href="#">
+                <img src="../images/shopping-cart.png" alt="Cart">
+            </a>
+            <a href="indexs.html">
+                <img src="../images/home.png" alt="Home">
+            </a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>FOR HIM <br><span>&amp;</span><br> FOR HER</h2>
+            <a href="collection.html" class="btn-primary">SHOP NOW</a>
+        </div>
+    </section>
+
+    <section class="best-seller">
+        <div class="section-header">
+            <a href="collection.html" class="btn-small">SHOP NOW</a>
+            <h3>Best Seller</h3>
+        </div>
+        <div id="best-seller-grid" class="products-grid"></div>
+    </section>
+
+    <footer>
+        <p>All Rights Reserved @AURA</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
 </body>
 </html>

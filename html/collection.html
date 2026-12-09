@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Collection</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="indexs.html"><img src="../images/turn-back.png" alt="Back"></a>
+        <div class="nav-icons">
+            <a href="#"><img src="../images/shopping-cart.png" alt="Cart"></a>
+            <a href="indexs.html"><img src="../images/home.png" alt="Home"></a>
+        </div>
+    </header>
+
+    <!-- عنوان الصفحة -->
+    <section class="collection">
+        <h2>OUR COLLECTION</h2>
+        <p>Explore our curated fragrance catalog</p>
+    </section>
+
+    <!-- تصنيفات العطور -->
+    <section class="categories">
+        <button class="category-btn active" data-filter="all">ALL</button>
+        <button class="category-btn" data-filter="men">MEN</button>
+        <button class="category-btn" data-filter="women">Women</button>
+    </section>
+
+    <!-- العطور بتنعرض من script.js -->
+    <section id="collection-grid" class="collection-grid"></section>
+
+    <div class="bottom-bar">
+        <span>SHOP</span>
+        <span>ABOUT US</span>
+        <span>CONTACT</span>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
