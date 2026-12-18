@@ -1,37 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../css/style.css">
-<title>Our Collection | AURA</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLORA | AURA</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
-<body data-page="collection">
-<div class="topbar"></div>
-<header>
-  <a href="indexs.html"><img class="icon" src="../images/turn-back.png" alt="back"></a>
-  <span class="logo">AURA</span>
-  <div class="icons">
-    <button class="cart-btn"><img class="icon" src="../images/shopping-cart.png" alt="cart"><span class="badge">0</span></button>
-  </div>
-</header>
-<div class="page-title">
-  <div>
-    <h1>OUR COLLECTION</h1>
-    <p>Explore our curated fragrance catalog</p>
-  </div>
-</div>
-<div class="filters">
-  <button class="filter active" data-filter="all">ALL</button>
-  <button class="filter" data-filter="men">MEN</button>
-  <button class="filter" data-filter="women">Women</button>
-</div>
-<div class="grid three" id="productsGrid"></div>
-<nav class="bottom-nav">
-  <a href="collection.html">SHOP</a>
-  <a href="#">ABOUT US</a>
-  <a href="#">CONTACT</a>
-</nav>
-<script src="../js/script.js"></script>
+<body data-page="product">
+
+    <!-- الشريط العلوي والأيقونات (رجوع، مفضلة، مشاركة) -->
+    <header class="product-header">
+        <a href="collection.html" class="back-btn">
+            <img class="icon" src="../images/turn-back.png" alt="Back">
+        </a>
+        <div class="product-actions">
+            <button class="icon-btn" id="fav-btn" aria-label="Favorite">
+                <img class="icon" src="../images/heart.png" alt="Favorite">
+            </button>
+            <button class="icon-btn" id="share-btn" aria-label="Share">
+                <img class="icon" src="../images/share.png" alt="Share">
+            </button>
+        </div>
+    </header>
+
+    <!-- صورة العطر الرئيسية -->
+    <section class="product-image-container">
+        <img id="product-img" src="../images/FLORA.jpeg" alt="FLORA Perfume">
+    </section>
+
+    <!-- تفاصيل العطر -->
+    <main class="product-details">
+        
+        <!-- الاسم والسعر -->
+        <div class="product-title-row">
+            <h1 id="product-name">FLORA</h1>
+            <span id="product-price" class="price">$125</span>
+        </div>
+
+        <!-- الوصف -->
+        <p id="product-desc" class="product-description">
+            An iconic and warm fragrance blending crisp white Jasmine, creamy sandalwood, and golden amber for an unforgettable presence.
+        </p>
+
+        <!-- قسم مكونات العطر (Fragrance Notes) -->
+        <div class="notes-section">
+            <h3>Fragrance Notes</h3>
+            <div class="notes-grid" id="notes-grid">
+                <div class="note-item">
+                    <div class="note-circle">Jasmine</div>
+                </div>
+                <div class="note-item">
+                    <div class="note-circle">Sandalwood</div>
+                </div>
+                <div class="note-item">
+                    <div class="note-circle">Amber</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- اختيار الحجم (Size) -->
+        <div class="size-section">
+            <h3>Size</h3>
+            <div class="size-options">
+                <button class="size-btn" data-size="50 ml">50 ml</button>
+                <button class="size-btn active" data-size="100 ml">100 ml</button>
+                <button class="size-btn" data-size="200 ml">200 ml</button>
+            </div>
+        </div>
+
+        <!-- اختيار الكمية (Quantity) -->
+        <div class="quantity-section">
+            <h3>Quantity</h3>
+            <div class="quantity-controls">
+                <button id="decrease-qty" class="qty-btn">-</button>
+                <span id="qty-value">1</span>
+                <button id="increase-qty" class="qty-btn">+</button>
+            </div>
+        </div>
+
+        <!-- زر الإضافة للسلة -->
+        <button id="add-to-cart-btn" class="btn-add-cart">
+            <img class="icon" src="../images/shopping-cart.png" alt="Cart">
+            Add to cart
+        </button>
+
+    </main>
+
+    <!-- ربط ملف الجافاسكريبت للمرحلة القادمة -->
+    <script src="../js/script.js"></script>
 </body>
 </html>
