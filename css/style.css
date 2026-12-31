@@ -1,0 +1,507 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ink: #211a16;
+    --brown: #49372d;
+    --muted: #62564d;
+    --cream: #f8f5f0;
+    --paper: #fffdf9;
+    --sand: #e9dfd2;
+    --gold: #94683e;
+    --line: #cbb8a5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Manrope", "Segoe UI", Arial, sans-serif;
+    letter-spacing: .1px;
+    line-height: 1.55;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.announcement {
+    min-height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 12px;
+    background: var(--brown);
+    color: #f7eee4;
+    font-size: 11px;
+    letter-spacing: 2.2px;
+    text-align: center;
+}
+
+.site-header {
+    min-height: 76px;
+    max-width: 1280px;
+    margin: auto;
+    padding: 12px 5.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: var(--cream);
+}
+
+.logo {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 5px;
+    font-weight: 600;
+    line-height: 1;
+    color: #2b2019;
+}
+
+.logo span {
+    display: none;
+    color: #c29a68;
+    font-size: 1.12em;
+    margin-left: 1px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.main-nav a, .footer-links a {
+    font-family: "Manrope", "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #38291f;
+    transition: .2s ease;
+}
+
+.main-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 18px;
+    border: 1.5px solid #8b6242;
+    border-radius: 15px;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #fffdf9;
+    background: #6f4b32;
+    border-color: #6f4b32;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon-link {
+    width: 25px;
+    height: 27px;
+    display: inline-flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-link img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 50px;
+    background: var(--gold);
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+}
+
+.menu-toggle img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.hero {
+    max-width: 1280px;
+    height: clamp(390px, 48vw, 590px);
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    background: #c9b9a8;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(29,22,18,.48), rgba(29,22,18,.30) 50%, rgba(29,22,18,.48));
+}
+
+.hero-copy {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    width: min(88%, 620px);
+    max-width: 620px;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.eyebrow {
+    color: #80552f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero-copy h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(52px, 7vw, 88px);
+    line-height: .96;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-copy h1 em,
+.story-strip em,
+.contact-aside em {
+    font-weight: 400;
+}
+
+.hero-copy > p:not(.eyebrow) {
+    color: #fffaf4;
+    font-size: 15px;
+    letter-spacing: .3px;
+    margin-bottom: 25px;
+}
+
+.hero-copy .button {
+    margin: 0 auto;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 47px;
+    padding: 0 24px;
+    border: 1px solid transparent;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    transition: .2s ease;
+}
+
+.button-light {
+    background: var(--paper);
+    color: var(--brown);
+}
+
+.button-light:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.button-outline {
+    border-color: #8b6242;
+    color: #49301f;
+    white-space: nowrap;
+}
+
+.button-outline:hover {
+    color: white;
+    background: #6f4b32;
+}
+
+.section-wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: 5.5%;
+    padding-right: 5.5%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 27px;
+}
+
+.section-heading h2,
+.page-intro h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(32px, 4vw, 45px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: .4px;
+}
+
+.text-link {
+    font-size: 13px;
+    letter-spacing: 1.4px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 7px;
+}
+
+.text-link span {
+    color: var(--gold);
+    margin-left: 8px;
+}
+
+.home-grid {
+    padding-bottom: 72px !important;
+}
+
+.section-wrap:not(.collection-main):not(.cart-main):not(.contact-main):not(.product-detail) {
+    padding-top: 68px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 26px 20px;
+}
+
+.product-card {
+    min-width: 0;
+}
+
+.product-photo {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.7;
+    background: var(--sand);
+}
+
+.product-photo > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.product-photo:hover > img {
+    transform: none;
+}
+
+.quick-view {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px;
+    text-align: center;
+    color: white;
+    background: rgba(55,41,32,.78);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    opacity: 0;
+    transition: opacity .2s;
+}
+
+.product-photo:hover .quick-view {
+    opacity: 0;
+}
+
+.product-card-bottom {
+    padding: 13px 2px 0;
+}
+
+.product-card-bottom h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.product-card-bottom p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+.product-buy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 9px;
+}
+
+.product-buy strong {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quick-add {
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: transparent;
+    display: grid;
+    place-items: center;
+    transition: .2s;
+}
+
+.quick-add:hover {
+    background: var(--brown);
+}
+
+.quick-add img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
+
+.quick-add:hover img {
+    filter: brightness(0) invert(1);
+}
+
+.story-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 48px max(5.5%, calc((100% - 1060px)/2));
+    background: #eee6dc;
+}
+
+.story-strip h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(27px, 3.5vw, 39px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: .4px;
+}
+
+.story-strip > p {
+    max-width: 300px;
+    color: #44372e;
+    font-size: 16px;
+}
+
+.site-footer {
+    margin-top: 65px;
+    padding: 36px 5.5% 25px;
+    text-align: center;
+    background: #302720;
+    color: #493a30;
+}
+
+.footer-logo {
+    display: inline-block;
+    font-size: 32px;
+}
+
+.site-footer > p {
+    font: italic 14px Georgia, serif;
+    color: #c4b7a9;
+    margin: 8px 0 17px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 24px;
+}
+
+.footer-links a {
+    color: #493a30;
+    font-size: 12px;
+}
+
+.site-footer small {
+    color: #62564d;
+    font-size: 12px;
+}
+
+.logo,
+.hero-copy h1,
+.section-heading h2,
+.page-intro h1,
+.story-strip h2,
+.product-card-bottom h3,
+.detail-title-row h1,
+.cart-summary h2,
+.empty-cart h2,
+.contact-aside h2,
+.empty-cart-mark {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.page-intro > p:last-child,
+.story-strip > p {
+    color: #44372e;
+    font-size: 16px;
+}
+
+.contact-layout-single {
+    display: block;
+    max-width: 680px;
+}
+
+.contact-layout-single .contact-form {
+    width: 100%;
+}
+\*خلصت تنسيقات الصفحة الرئيسية الأساسيةو الهيدر والهيرو، شبكة المنتجات و الفوتر ونموذج التواصل*/
