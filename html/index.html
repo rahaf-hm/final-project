@@ -1,1 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Discover the AURA fragrance collection." name="description"/>
+  <title>AURA | Home</title>
+  <!-- ربط ملف الـ css المشترك -->
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body data-page="home">
+  <!-- الشريط اللي فوق خالص -->
+  <div class="announcement">
+   AURA &mdash; A SCENT THAT STAYS WITH YOU
+  </div>
 
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+   <!-- زر القائمة للموبايل -->
+   <button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
+    <img alt="" src="images/menu.png"/>
+   </button>
+
+   <a class="logo" href="index.html">AURA</a>
+
+   <nav aria-label="Main navigation" class="main-nav">
+    <a class="active" href="index.html">HOME</a>
+    <a href="html/collection.html">COLLECTION</a>
+    <a href="html/contact.html">CONTACT</a>
+    <a href="html/about.html">ABOUT US</a>
+   </nav>
+
+   <!-- أيقونات الهوم والسلة -->
+   <div class="header-actions">
+    <a aria-label="Home" class="icon-link home-icon" href="index.html">
+     <img alt="Home" src="images/home.png"/>
+    </a>
+    <a aria-label="Shopping cart" class="icon-link cart-link" href="html/cart.html">
+     <img alt="Cart" src="images/shopping-cart.png"/>
+     <!-- عداد السلة بيتغير من الجافاسكريبت -->
+     <span class="badge">0</span>
+    </a>
+   </div>
+  </header>
+
+  <main>
+   <!-- البانر الرئيسي -->
+   <section class="hero">
+    <img alt="AURA fragrances for him and her" class="hero-img" src="images/FOR HIM-HER AURA.jpeg"/>
+    <div class="hero-shade"></div> <!-- طبقة غامقة خفيفة عشان الكلام يبين واضح -->
+    <div class="hero-copy">
+     <p class="eyebrow">THE ART OF FRAGRANCE</p>
+     <h1>
+      FOR HIM
+      <br/>
+      <em>&amp; FOR HER</em>
+     </h1>
+     <p>Find the fragrance that tells your story.</p>
+     <a class="button button-light" href="html/collection.html">
+      EXPLORE COLLECTION
+      <span>&nearrow;</span>
+     </a>
+    </div>
+   </section>
+
+   <!-- قسم الأكثر مبيعاً -->
+   <section class="section-wrap">
+    <div class="section-heading">
+     <div>
+      <p class="eyebrow">OUR FAVORITES</p>
+      <h2>Best Sellers</h2>
+     </div>
+    </div>
+    <!-- هون بنعرض المنتجات من ملف script.js -->
+    <div aria-live="polite" class="product-grid home-grid" id="bestSeller"></div>
+   </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+   <a class="logo footer-logo" href="index.html">AURA</a>
+   <p>Find your own signature scent.</p>
+   <div class="footer-links">
+    <a href="html/collection.html">Shop</a>
+    <a href="html/contact.html">Contact</a>
+   </div>
+   <small>&copy; 2026 AURA. All rights reserved.</small>
+  </footer>
+
+<!--ربط ملفات الجافا -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+ </body>
+</html>
