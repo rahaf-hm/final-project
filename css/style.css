@@ -1182,4 +1182,249 @@ img {
     }
 }
 
-/* نهاية تنسيقات الصفحات الداخلية لمتجر AURA */
+
+
+@media (max-width: 900px) {
+
+
+    .site-header {
+        gap: 12px;
+    }
+
+
+    .main-nav {
+        gap: 7px;
+    }
+
+  
+    .main-nav a {
+        padding: 0 10px;
+        font-size: 10px;
+    }
+}
+
+
+
+@media (max-width: 760px) {
+
+    .site-header {
+        min-height: 67px;
+        padding: 10px 5%;
+        gap: 12px;
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        width: 28px;
+    }
+
+
+    .logo {
+        font-size: 32px;
+        letter-spacing: 5px;
+    }
+
+    
+    .main-nav {
+        display: none;
+        position: absolute;
+        z-index: 10;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 18px 6%;
+        background: var(--paper);
+        box-shadow: 0 12px 18px #0001;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+  
+    .main-nav.open {
+        display: flex;
+    }
+
+    
+    .main-nav a {
+        width: 100%;
+        justify-content: flex-start;
+        min-height: 44px;
+        font-size: 12px;
+    }
+
+ 
+    .header-actions {
+        gap: 14px;
+    }
+
+   
+    .home-icon {
+        display: none;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+   
+    .hero-img {
+        object-position: 57% center;
+    }
+
+    .hero-shade {
+        background: rgba(29,22,18,.43);
+    }
+
+    .hero-copy {
+        left: 50%;
+        right: auto;
+        width: 88%;
+        text-align: center;
+        transform: translate(-50%, -50%);
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(48px, 12vw, 68px);
+    }
+
+   
+    .section-wrap:not(.collection-main):not(.cart-main):not(.contact-main):not(.product-detail) {
+        padding-top: 45px;
+    }
+
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 13px;
+    }
+
+
+    .product-card-bottom h3 {
+        font-size: 15px;
+    }
+
+   
+    .story-strip {
+        flex-direction: column;
+        align-items: start;
+        gap: 18px;
+        padding: 35px 7%;
+    }
+
+  
+    .story-strip > p {
+        max-width: 100%;
+    }
+
+
+    .collection-main,
+    .cart-main,
+    .contact-main {
+        padding-top: 38px;
+    }
+
+    .collection-tools {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+
+    .search-box {
+        width: 100%;
+    }
+
+
+    .detail-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+    .detail-image {
+        max-height: 480px;
+    }
+
+
+    .product-detail {
+        padding-top: 22px;
+    }
+
+   
+    .detail-info {
+        padding-top: 0;
+    }
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .cart-item {
+        grid-template-columns: 80px minmax(0,1fr) auto;
+        gap: 11px;
+    }
+
+    .cart-item > img {
+        width: 80px;
+    }
+    .cart-item-info > p {
+        display: none;
+    }
+    .cart-item-end {
+        gap: 12px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-aside {
+        padding-bottom: 0;
+    }
+
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+  
+    .about-story {
+        padding: 28px 20px;
+    }
+
+    .about-cta {
+        padding: 28px 18px;
+    }
+}
+
+
+@media (max-width: 390px) {
+
+
+    .cart-item {
+        grid-template-columns: 68px minmax(0,1fr) auto;
+        gap: 8px;
+    }
+
+
+    .cart-item > img {
+        width: 68px;
+    }
+
+    .cart-item-info h2 {
+        font-size: 14px;
+    }
+
+
+    .cart-item-end strong {
+        font-size: 11px;
+    }
+
+  
+    .filter {
+        padding: 9px 13px;
+    }
+}
