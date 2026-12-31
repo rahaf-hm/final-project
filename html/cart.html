@@ -1,1 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Your Shopping Cart | AURA
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+ </head>
 
+ <body data-page="cart">
+
+  <!-- الشريط العلوي -->
+  <div class="announcement">
+   AURA &mdash; A SCENT THAT STAYS WITH YOU
+  </div>
+
+  <!-- رأس الصفحة -->
+  <header class="site-header">
+   <button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
+    <img alt="" src="../images/menu.png"/>
+   </button>
+
+   <a class="logo" href="indexs.html">AURA</a>
+
+   <nav aria-label="Main navigation" class="main-nav">
+    <a href="indexs.html">HOME</a>
+    <a href="collection.html">COLLECTION</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="about.html">ABOUT US</a>
+   </nav>
+
+   <div class="header-actions">
+    <a aria-label="Home" class="icon-link home-icon" href="indexs.html">
+     <img alt="Home" src="../images/home.png"/>
+    </a>
+
+    <a aria-label="Shopping cart" class="icon-link cart-link active" href="cart.html">
+     <img alt="Cart" src="../images/shopping-cart.png"/>
+     <span class="badge">0</span>
+    </a>
+   </div>
+  </header>
+
+  <!-- محتوى الصفحة -->
+  <main class="section-wrap cart-main">
+   <div class="page-intro">
+    <p class="eyebrow">
+     YOUR AURA SELECTION
+    </p>
+
+    <h1>
+     Shopping Cart
+    </h1>
+
+    <p>
+     Review your selected fragrances.
+    </p>
+   </div>
+
+   <div id="cartContent">
+   </div>
+  </main>
+
+  <!-- أسفل الصفحة -->
+  <footer class="site-footer">
+   <a class="logo footer-logo" href="indexs.html">
+    AURA
+   </a>
+
+   <small>
+    &copy; 2026 AURA. All rights reserved.
+   </small>
+  </footer>
+
+  <!-- ملفات JavaScript -->
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/script.js"></script>
+
+ </body>
+</html>
