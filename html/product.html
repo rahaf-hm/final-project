@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Fragrance | AURA</title>
+  <!-- ملف الستايل المشترك -->
+  <link href="../css/style.css" rel="stylesheet"/>
+ </head>
+ <body data-page="product">
+  <!-- الشريط اللي فوق خالص -->
+  <div class="announcement">
+   AURA &mdash; A SCENT THAT STAYS WITH YOU
+  </div>
+
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+   <!-- زر القائمة للموبايل -->
+   <button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
+    <img alt="" src="../images/menu.png"/>
+   </button>
+
+   <a class="logo" href="../index.html">AURA</a>
+
+   <nav aria-label="Main navigation" class="main-nav">
+    <a href="../index.html">HOME</a>
+    <a class="active" href="collection.html">COLLECTION</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="about.html">ABOUT US</a>
+   </nav>
+
+   <!-- أيقونات الهوم والسلة -->
+   <div class="header-actions">
+    <a aria-label="Home" class="icon-link home-icon" href="../index.html">
+     <img alt="Home" src="../images/home.png"/>
+    </a>
+    <a aria-label="Shopping cart" class="icon-link cart-link" href="cart.html">
+     <img alt="Cart" src="../images/shopping-cart.png"/>
+     <!-- عداد السلة للجافا -->
+     <span class="badge">0</span>
+    </a>
+   </div>
+  </header>
+
+  <!-- المحتوى الرئيسي لصفحة المنتج -->
+  <main class="product-detail section-wrap">
+   <a class="back-link" href="collection.html">
+    &larr; BACK TO COLLECTION
+   </a>
+
+   <div class="detail-layout">
+    <!-- صورة المنتج -->
+    <div class="detail-image">
+     <img alt="Selected AURA fragrance" id="productImage" src="../images/FLORA.jpeg"/>
+     <span class="image-label">AURA EXCLUSIVE</span>
+    </div>
+
+    <!-- تفاصيل المنتج والخيارات -->
+    <section class="detail-info">
+     <p class="eyebrow">AURA FRAGRANCE</p>
+     <div class="detail-title-row">
+      <h1 id="productName">FLORA</h1>
+      <span class="detail-price" id="productPrice">$125</span>
+     </div>
+
+     <!-- الوصف والنوتس للجافا -->
+     <p class="detail-description" id="productDescription"></p>
+
+     <div class="notes-block">
+      <h2>Fragrance notes</h2>
+      <div class="note-list" id="productNotes"></div>
+     </div>
+
+     <!-- اختيار حجم العطر -->
+     <div class="option-block">
+      <h2>Choose your size</h2>
+      <div class="size-options">
+       <button class="size-option active" data-size="50 ml">50 ml</button>
+       <button class="size-option" data-size="100 ml">100 ml</button>
+       <button class="size-option" data-size="200 ml">200 ml</button>
+      </div>
+     </div>
+
+     <!-- اختيار الكمية -->
+     <div class="quantity-row">
+      <h2>Quantity</h2>
+      <div class="quantity-control">
+       <button aria-label="Decrease quantity" id="minus">&minus;</button>
+       <output id="quantity">1</output>
+       <button aria-label="Increase quantity" id="plus">+</button>
+      </div>
+     </div>
+
+     <!-- زر الإضافة للسلة -->
+     <button class="button add-to-cart-button" id="addCart">
+      <img alt="" src="../images/shopping-cart.png"/>
+      ADD TO CART
+     </button>
+     <p class="detail-note">
+      A carefully selected scent, made to become part of your story.
+     </p>
+    </section>
+   </div>
+  </main>
+
+  <!-- الفوتر موحد مع الصفحة الرئيسية -->
+  <footer class="site-footer">
+   <a class="logo footer-logo" href="../index.html">AURA</a>
+   <p>Find your own signature scent.</p>
+   <div class="footer-links">
+    <a href="collection.html">Shop</a>
+    <a href="contact.html">Contact</a>
+   </div>
+   <small>&copy; 2026 AURA. All rights reserved.</small>
+  </footer>
+
+<!--ربط ملفات الجافا -->
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/script.js"></script>
+ </body>
+</html>
