@@ -1,116 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
-   Our Collection | AURA
-  </title>
-  <link href="../css/style.css" rel="stylesheet"/>
-  <script defer="" src="../js/products.js">
-  </script>
-  <script defer="" src="../js/cart.js">
-  </script>
-  <script defer="" src="../js/script.js">
-  </script>
- </head>
- <body data-page="collection">
-  <div class="announcement">
-   AURA &mdash; A SCENT THAT STAYS WITH YOU
-  </div>
-  <header class="site-header">
-   <button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
-    <img alt="" src="../images/menu.png"/>
-   </button>
-   <a class="logo" href="indexs.html">
-    AURA
-   </a>
-   <nav aria-label="Main navigation" class="main-nav">
-    <a href="indexs.html">
-     HOME
-    </a>
-    <a class="active" href="collection.html">
-     COLLECTION
-    </a>
-    <a href="contact.html">
-     CONTACT
-    </a>
-    <a href="about.html">
-     ABOUT US
-    </a>
-   </nav>
-   <div class="header-actions">
-    <a aria-label="Home" class="icon-link home-icon" href="indexs.html">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection | AURA</title>
+    <link href="../css/style.css" rel="stylesheet">
+</head>
 
-     <img alt="Home" src="../images/home.png"/>
-    </a>
-    <a aria-label="Shopping cart" class="icon-link cart-link" href="cart.html">
+<body data-page="collection">
 
-     <img alt="Cart" src="../images/shopping-cart.png"/>
-     <span class="badge">
-      0
-     </span>
-    </a>
-   </div>
-  </header>
-  <main class="section-wrap collection-main">
-    
-   <div class="page-intro">
-    <p class="eyebrow">
-     DISCOVER YOUR SCENT
-    </p>
-    <h1>
-     Our Collection
-    </h1>
-    <p>
-     Explore fragrances created to leave a lasting impression.
-    </p>
-   </div>
-   <div class="collection-tools">
-    <div aria-label="Filter products" class="filters" role="group">
-     <button class="filter active" data-filter="all">
-      ALL
-     </button>
-     <button class="filter" data-filter="men">
-      FOR HIM
-     </button>
-     <button class="filter" data-filter="women">
-      FOR HER
-     </button>
+    <!-- الشريط العلوي -->
+    <div class="announcement">
+        AURA &mdash; A SCENT THAT STAYS WITH YOU
     </div>
-    <label class="search-box">
-     <span>
-      &telrec;
-     </span>
-     <input aria-label="Search fragrances" id="productSearch" placeholder="Search fragrances..." type="search"/>
-    </label>
-   </div>
-   <p class="result-count" id="resultCount">
-   </p>
-   <div aria-live="polite" class="product-grid collection-grid" id="productsGrid">
-   </div>
-   <p class="empty-message" hidden="" id="emptyMessage">
-    No fragrances match your search.
-   </p>
-  </main>
-  <footer class="site-footer">
-   <a class="logo footer-logo" href="indexs.html">
-    AURA
-   </a>
-   <p>
-    Find your own signature scent.
-   </p>
-   <div class="footer-links">
-    <a href="indexs.html">
-     Home
-    </a>
-    <a href="contact.html">
-     Contact
-    </a>
-   </div>
-   <small>
-    &copy; 2026 AURA. All rights reserved.
-   </small>
-  </footer>
- </body>
+
+    <!-- رأس الصفحة وروابط التنقل -->
+    <header class="site-header">
+
+        <button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">
+            <img alt="" src="../images/menu.png">
+        </button>
+
+        <a class="logo" href="indexs.html">AURA</a>
+
+        <nav aria-label="Main navigation" class="main-nav">
+            <a href="indexs.html">HOME</a>
+            <a class="active" href="collection.html">COLLECTION</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="about.html">ABOUT US</a>
+        </nav>
+
+        <!-- أيقونات الصفحة والسلة -->
+        <div class="header-actions">
+
+            <a aria-label="Home" class="icon-link home-icon" href="indexs.html">
+                <img alt="Home" src="../images/home.png">
+            </a>
+
+            <a aria-label="Shopping cart" class="icon-link cart-link" href="cart.html">
+                <img alt="Cart" src="../images/shopping-cart.png">
+                <span class="badge">0</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي لصفحة المجموعة -->
+    <main class="section-wrap collection-main">
+
+        <!-- عنوان الصفحة والوصف -->
+        <div class="page-intro">
+            <p class="eyebrow">DISCOVER YOUR SCENT</p>
+            <h1>Our Collection</h1>
+            <p>
+                Explore fragrances created to leave a lasting impression.
+            </p>
+        </div>
+
+        <!-- أزرار تصنيف المنتجات والبحث -->
+        <div class="collection-tools">
+
+            <div aria-label="Filter products" class="filters" role="group">
+                <button class="filter active" data-filter="all">ALL</button>
+                <button class="filter" data-filter="men">FOR HIM</button>
+                <button class="filter" data-filter="women">FOR HER</button>
+            </div>
+
+            <!-- مربع البحث عن العطور -->
+            <label class="search-box">
+                <span>&telrec;</span>
+                <input
+                    aria-label="Search fragrances"
+                    id="productSearch"
+                    placeholder="Search fragrances..."
+                    type="search">
+            </label>
+
+        </div>
+
+        <!-- عدد المنتجات المطابقة -->
+        <p class="result-count" id="resultCount"></p>
+
+        <!-- المكان الذي تظهر فيه المنتجات بواسطة JavaScript -->
+        <div
+            aria-live="polite"
+            class="product-grid collection-grid"
+            id="productsGrid">
+        </div>
+
+        <!-- رسالة تظهر عندما لا توجد منتجات مطابقة -->
+        <p class="empty-message" hidden id="emptyMessage">
+            No fragrances match your search.
+        </p>
+
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="site-footer">
+
+        <a class="logo footer-logo" href="indexs.html">AURA</a>
+
+        <p>Find your own signature scent.</p>
+
+        <div class="footer-links">
+            <a href="indexs.html">Home</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <small>
+            &copy; 2026 AURA. All rights reserved.
+        </small>
+
+    </footer>
+
+    <!-- ربط ملفات JavaScript في نهاية الصفحة -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
 </html>
